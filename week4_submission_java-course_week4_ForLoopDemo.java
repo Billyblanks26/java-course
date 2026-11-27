@@ -1,0 +1,52 @@
+/**
+ * Practical Session 4 - Task 3: The for Loop - Counter-Controlled Repetition
+ * Demonstrates standard for loops, accumulators, countdowns, step increments,
+ * multiplication tables, and enhanced for-each loops.
+ * @author Bill Waweru
+ * @regNo 26ZAD201366
+ * @date 2026-11-26
+ */
+public class ForLoopDemo {
+    public static void main(String[] args) {
+        // Example 1: Basic for loop - print numbers 1 to 5
+        System.out.println("=== EXAMPLE 1: Numbers 1 to 5 ===");
+        for (int i = 1; i <= 5; i++) {
+            System.out.println("Number: " + i);
+        }
+
+        // Example 2: Sum of numbers 1 to 100
+        System.out.println("\n=== EXAMPLE 2: Sum of 1 to 100 ===");
+        int sum = 0;
+        for (int i = 1; i <= 100; i++) {
+            sum += i;
+        }
+        System.out.println("Sum of numbers 1 to 100 = " + sum);
+
+        // Example 3: Countdown from 10 to 1
+        System.out.println("\n=== EXAMPLE 3: Countdown ===");
+        for (int i = 10; i >= 1; i--) {
+            System.out.print(i + " ");
+        }
+        System.out.println("Blast off!");
+
+        // Example 4: Print even numbers from 2 to 20
+        System.out.println("\n=== EXAMPLE 4: Even Numbers 2 to 20 ===");
+        for (int i = 2; i <= 20; i += 2) {
+            System.out.print(i + " ");
+        }
+        System.out.println();
+
+        // Example 5: Multiplication table for 7
+        System.out.println("\n=== EXAMPLE 5: Multiplication Table for 7 ===");
+        for (int i = 1; i <= 10; i++) {
+            System.out.println("7 x " + i + " = " + (7 * i));
+        }
+
+        // Example 6: Enhanced for loop (for-each) with an array
+        System.out.println("\n=== EXAMPLE 6: Enhanced for Loop ===");
+        String[] students = {"Alice", "Bob", "Charlie", "Diana"};
+        for (String student : students) {
+            System.out.println("Student: " + student);
+        }
+    }
+}
